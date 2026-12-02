@@ -1,0 +1,31 @@
+{
+  "name": "aquapure-ai-automation",
+  "version": "1.0.0",
+  "description": "Automated daily Instagram AI marketing pipeline for AquaPure Water Solutions using n8n, Groq, Hugging Face, Cloudinary/ImgBB, Meta Graph API, and Firebase Firestore.",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "run:once": "tsx src/runOnce.ts",
+    "start:scheduler": "tsx src/scheduler.ts",
+    "start:server": "tsx src/server.ts",
+    "verify": "tsx src/verify.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "firebase": "^11.0.2",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/node": "^22.10.1",
+    "@types/node-cron": "^3.0.11",
+    "eslint": "^9.15.0",
+    "globals": "^15.12.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.16.0"
+  }
+}
